@@ -14,27 +14,31 @@
 
 android_app {
     name: "ParanoidSense",
-    srcs: ["src/**/*.java", "src/**/*.kt"],
-    static_libs: [
-        "androidx.core_core",
-        "androidx.appcompat_appcompat",
-        "setup-wizard-lib",
-        "setupcompat",
-        "setupdesign",
-        "vendor.aospa.biometrics.face",
-        "vendor.aospa.biometrics.face.impl",
-    ],
+    target: {
+        android_arm64: {
+            srcs: ["src/**/*.java", "src/**/*.kt"],
+            static_libs: [
+                "androidx.core_core",
+                "androidx.appcompat_appcompat",
+                "setup-wizard-lib",
+                "setupcompat",
+                "setupdesign",
+                "vendor.aospa.biometrics.face",
+                "vendor.aospa.biometrics.face.impl",
+            ],
 
-    required: [
-        "libFaceDetectCA",
-        "libmegface_faceunlock",
-        "libMegviiUnlock",
-        "libMegviiUnlock-jni-1.2",
-        "default_permissions_co.aospa.sense.xml",
-        "hiddenapi-whitelist-co.aospa.sense.xml",
-        "privapp_whitelist_co.aospa.sense.xml",
-        "ParanoidSenseOverlay",
-    ],
+            required: [
+                "libFaceDetectCA",
+                "libmegface_faceunlock",
+                "libMegviiUnlock",
+                "libMegviiUnlock-jni-1.2",
+                "default_permissions_co.aospa.sense.xml",
+                "hiddenapi-whitelist-co.aospa.sense.xml",
+                "privapp_whitelist_co.aospa.sense.xml",
+                "ParanoidSenseOverlay",
+            ],
+        },
+    },
 
     platform_apis: true,
     privileged: true,
