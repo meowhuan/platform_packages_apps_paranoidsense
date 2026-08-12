@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">面部解锁</string>
+
+    <!-- Enroll activity -->
+    <string name="face_enroll_title">将面部对准相机中央</string>
+    <string name="face_enroll_description">请保持不动，并确保处于光线充足的环境中</string>
+
+    <!-- Try Again activity -->
+    <string name="face_try_again_title">无法捕捉到您的面部</string>
+    <string name="face_try_again_description">点击下方重试。请确保处于光线充足的环境，并且面部未被遮挡</string>
+    <string name="btn_try_again">重试</string>
+
+    <!-- Vendor Messages -->
+    <string name="attr_light_dark">面部需要更多光线</string>
+    <string name="attr_light_high">面部光线过强</string>
+    <string name="attr_light_shadow">面部阴影过多</string>
+    <string name="unlock_failed_face_blur">面部过于模糊</string>
+    <string name="unlock_failed_face_large">面部距离太近</string>
+    <string name="unlock_failed_face_multi">检测到多张面孔</string>
+    <string name="unlock_failed_face_not_complete">仅检测到部分面部</string>
+    <string name="unlock_failed_face_small">面部距离太远</string>
+</resources>
